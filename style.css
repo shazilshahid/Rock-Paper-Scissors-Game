@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.heading{
+    background-color: black;
+    color: white;
+    height: 5rem;
+    text-align: center;
+    line-height: 5rem;
+}
+.choice{
+    height: 165px;
+    width: 165px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+img{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.choice:hover{
+    cursor: pointer;
+    background-color: black;
+}
+.choices{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 3rem;
+    margin-top: 3rem;
+}
+.scores{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 3rem;
+    font-size: 40px;
+    margin-top: 3rem;
+}
+.msg{
+    justify-content: center;
+    text-align: center;
+    background-color: black;
+    color: white;
+    width: fit-content;
+    margin: 0 auto;
+    padding: 5px;
+    font-size: 2rem;
+    border-radius: 10px;
+}
+.msg-container{
+    margin-top: 3rem;
+    padding: 2rem;
+}
+@media (max-width: 400px) {
+    body {
+        background-color: lightblue; /* example */
+        font-size: 10px;
+    }
+
+    .heading {
+        word-spacing: 1rem;
+    }
+
+    .score {
+        font-size: 20px;
+        margin-top: 10rem;
+    }
+
+    .msg {
+        font-size: 20px;
+    }
+    img{
+        height: 3.2rem;
+        width: 3.2rem;
+        margin-top: 4rem;
+    }
+
+    .choice {
+        width: 10px;
+        height: 10px;
+    }
+}
